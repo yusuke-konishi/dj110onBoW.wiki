@@ -1,4 +1,4 @@
-## 前提環境
+# 前提環境
 
 - OS: Windows 10 Pro x64, Version 1607
   - ターミナル: Bash on Ubuntu on Windows (Ubuntu 14.04 LTS ベース)
